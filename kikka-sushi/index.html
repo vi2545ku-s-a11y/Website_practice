@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIKKA 菊花 — Äkta japansk sushi i Stockholm</title>
+  <meta name="description" content="Sushi, yakitori och teriyaki tillagat med färska råvaror — sedan 2004, i sex restauranger runt Stockholm.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Shippori+Mincho+B1:wght@600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__kanji">菊花</span>
+      <span class="preloader__name">KIKKA</span>
+    </div>
+  </div>
+
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><span class="cursor__label">DRA</span></div>
+  </div>
+
+  <!-- ============ GRAIN OVERLAY ============ -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a href="#top" class="header__logo" data-scroll-to="#top">
+      <span class="header__logo-kanji">菊花</span>
+      <span class="header__logo-name">KIKKA</span>
+    </a>
+    <nav class="header__nav" aria-label="Huvudmeny">
+      <a href="#meny" data-scroll-to="#meny">Meny</a>
+      <a href="#filosofi" data-scroll-to="#filosofi">Om oss</a>
+      <a href="#restauranger" data-scroll-to="#restauranger">Restauranger</a>
+    </nav>
+    <a href="#restauranger" class="btn btn--small magnetic" data-scroll-to="#restauranger">
+      <span>Beställ online</span>
+    </a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__kanji hero__kanji--1" aria-hidden="true" data-parallax="-18">寿司</div>
+      <div class="hero__kanji hero__kanji--2" aria-hidden="true" data-parallax="12">焼き鳥</div>
+      <div class="hero__enso" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none">
+          <path d="M 178 92 A 80 80 0 1 1 96 22" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-hero-fade>Stockholm — sedan 2004</p>
+        <h1 class="hero__title">
+          <span class="hero__line">SMAKEN</span>
+          <span class="hero__line hero__line--accent">AV JAPAN</span>
+        </h1>
+        <p class="hero__sub" data-hero-fade>
+          Sushi, yakitori och teriyaki tillagat för hand med färska råvaror —
+          varje dag, i sex restauranger runt Stockholm.
+        </p>
+        <div class="hero__actions" data-hero-fade>
+          <a href="#meny" class="btn magnetic" data-scroll-to="#meny"><span>Utforska menyn</span></a>
+          <a href="#restauranger" class="btn btn--ghost magnetic" data-scroll-to="#restauranger"><span>Hitta restaurang</span></a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" data-hero-fade aria-hidden="true">
+        <span>Skrolla</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__inner">
+        <div class="marquee__group">
+          <span>Irasshaimase</span><i>●</i><span>いらっしゃいませ</span><i>●</i>
+          <span>Färska råvaror varje dag</span><i>●</i><span>Sushi</span><i>●</i>
+          <span>Yakitori</span><i>●</i><span>Teriyaki</span><i>●</i>
+        </div>
+        <div class="marquee__group">
+          <span>Irasshaimase</span><i>●</i><span>いらっしゃいませ</span><i>●</i>
+          <span>Färska råvaror varje dag</span><i>●</i><span>Sushi</span><i>●</i>
+          <span>Yakitori</span><i>●</i><span>Teriyaki</span><i>●</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ FILOSOFI ============ -->
+    <section class="philosophy" id="filosofi">
+      <div class="philosophy__kanji" aria-hidden="true" data-parallax="-14">匠</div>
+      <div class="philosophy__inner">
+        <p class="section-label" data-reveal>Vår filosofi — 私たちの哲学</p>
+        <h2 class="philosophy__statement" data-split>
+          Tradition möter innovation. Varje bit rullas, grillas och glaseras för hand.
+        </h2>
+        <div class="philosophy__body">
+          <p data-reveal>
+            Sedan 2004 har vi serverat äkta japansk sushi till stockholmare. Våra
+            kockar väljer råvarorna varje morgon — fisken ska vara blank, riset
+            ljummet och wasabin nyriven.
+          </p>
+          <p data-reveal>
+            Det som började som en liten sushibar har vuxit till sex restauranger,
+            men hantverket är detsamma: inga genvägar, inga halvfabrikat.
+          </p>
+        </div>
+        <div class="philosophy__stats">
+          <div class="stat" data-reveal>
+            <span class="stat__number" data-count="2004">2004</span>
+            <span class="stat__label">Grundat</span>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat__number" data-count="6">6</span>
+            <span class="stat__label">Restauranger</span>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat__number" data-count="11">11</span>
+            <span class="stat__label">Sorters nigiri</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DISH DECK (SWIPE) ============ -->
+    <section class="deck" id="meny">
+      <div class="deck__bg-kanji" aria-hidden="true">鶏照り焼き</div>
+
+      <div class="deck__head">
+        <p class="section-label" data-reveal>Utvalda rätter — お勧め</p>
+        <h2 class="deck__title" data-split>Svep genom köket</h2>
+        <p class="deck__hint" data-reveal>Dra åt sidan, använd piltangenterna eller knapparna.</p>
+      </div>
+
+      <div class="deck__viewport" data-cursor="drag">
+        <div class="deck__track">
+
+          <!-- 01 · TORI TERIYAKI -->
+          <article class="dish-card" data-accent="#ff5c33" data-kanji="鶏照り焼き" tabindex="0">
+            <div class="dish-card__art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="86" class="plate"/>
+                <path d="M40 108 h120 a60 34 0 0 1 -120 0 z" fill="#2c2119"/>
+                <path d="M40 108 h120 a60 10 0 0 1 -120 0 z" fill="#3a2c20"/>
+                <ellipse cx="100" cy="102" rx="52" ry="14" fill="#f2e9d8"/>
+                <rect x="58" y="76" width="34" height="20" rx="9" fill="#b4552d"/>
+                <rect x="88" y="66" width="38" height="22" rx="10" fill="#c96434"/>
+                <rect x="112" y="80" width="32" height="19" rx="9" fill="#b4552d"/>
+                <path d="M92 72 q10 -4 20 0" stroke="#ffb37a" stroke-width="3" stroke-linecap="round"/>
+                <path d="M64 82 q8 -3 16 0" stroke="#ff8a50" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="80" cy="98" r="1.8" fill="#f8f4ea"/>
+                <circle cx="104" cy="94" r="1.8" fill="#f8f4ea"/>
+                <circle cx="124" cy="99" r="1.8" fill="#f8f4ea"/>
+                <path d="M136 62 l14 -12 M142 66 l12 -8" stroke="#7fae5a" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="dish-card__meta">
+              <span class="dish-card__num">01</span>
+              <span class="dish-card__tag">Varmrätt</span>
+            </div>
+            <h3 class="dish-card__name">Tori Teriyaki</h3>
+            <p class="dish-card__kanji" aria-hidden="true">鶏照り焼き</p>
+            <p class="dish-card__desc">Grillad kyckling penslad med vår söta teriyakiglaze. Serveras med ris och mixsallad.</p>
+            <p class="dish-card__price">159 kr</p>
+          </article>
+
+          <!-- 02 · YAKITORI -->
+          <article class="dish-card" data-accent="#ffa62b" data-kanji="焼き鳥" tabindex="0">
+            <div class="dish-card__art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="86" class="plate"/>
+                <path d="M42 138 L158 62" stroke="#d9c7a7" stroke-width="5" stroke-linecap="round"/>
+                <rect x="60" y="102" width="30" height="24" rx="11" transform="rotate(-33 75 114)" fill="#c96a34"/>
+                <rect x="86" y="86" width="26" height="22" rx="10" transform="rotate(-33 99 97)" fill="#7fae5a"/>
+                <rect x="108" y="70" width="30" height="24" rx="11" transform="rotate(-33 123 82)" fill="#b4552d"/>
+                <path d="M30 160 L146 84" stroke="#d9c7a7" stroke-width="5" stroke-linecap="round"/>
+                <rect x="48" y="124" width="30" height="24" rx="11" transform="rotate(-33 63 136)" fill="#b4552d"/>
+                <rect x="74" y="108" width="26" height="22" rx="10" transform="rotate(-33 87 119)" fill="#7fae5a"/>
+                <rect x="96" y="92" width="30" height="24" rx="11" transform="rotate(-33 111 104)" fill="#c96a34"/>
+                <circle cx="72" cy="112" r="1.6" fill="#f8f4ea"/>
+                <circle cx="120" cy="80" r="1.6" fill="#f8f4ea"/>
+                <circle cx="108" cy="100" r="1.6" fill="#f8f4ea"/>
+              </svg>
+            </div>
+            <div class="dish-card__meta">
+              <span class="dish-card__num">02</span>
+              <span class="dish-card__tag">Varmrätt</span>
+            </div>
+            <h3 class="dish-card__name">Yakitori</h3>
+            <p class="dish-card__kanji" aria-hidden="true">焼き鳥</p>
+            <p class="dish-card__desc">Grillspett på kyckling med valfri jordnöts- eller sojasås. Serveras med ris och mixsallad.</p>
+            <p class="dish-card__price">155 kr</p>
+          </article>
+
+          <!-- 03 · SUSHI MIX -->
+          <article class="dish-card" data-accent="#ff8f73" data-kanji="寿司" tabindex="0">
+            <div class="dish-card__art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="86" class="plate"/>
+                <ellipse cx="72" cy="118" rx="30" ry="16" fill="#f2e9d8"/>
+                <path d="M42 112 q30 -22 60 0 q-6 10 -30 10 q-24 0 -30 -10z" fill="#ff8f73"/>
+                <path d="M52 106 q8 -5 16 -6 M62 112 q10 -6 22 -6" stroke="#ffc4b0" stroke-width="2.5" stroke-linecap="round"/>
+                <ellipse cx="134" cy="124" rx="26" ry="14" fill="#f2e9d8"/>
+                <path d="M108 118 q26 -18 52 0 q-5 9 -26 9 q-21 0 -26 -9z" fill="#ffb0a0"/>
+                <circle cx="110" cy="70" r="26" fill="#26221c"/>
+                <circle cx="110" cy="70" r="19" fill="#f2e9d8"/>
+                <circle cx="110" cy="70" r="8" fill="#ff8f73"/>
+                <path d="M104 64 l4 4 M112 74 l4 -4" stroke="#e8735a" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="dish-card__meta">
+              <span class="dish-card__num">03</span>
+              <span class="dish-card__tag">Sushi · 12 bitar</span>
+            </div>
+            <h3 class="dish-card__name">Sushi Mix</h3>
+            <p class="dish-card__kanji" aria-hidden="true">寿司</p>
+            <p class="dish-card__desc">Kockens val: åtta nigiri och fyra maki på dagens färskaste fisk.</p>
+            <p class="dish-card__price">159 kr</p>
+          </article>
+
+          <!-- 04 · YAKINIKU -->
+          <article class="dish-card" data-accent="#e0475b" data-kanji="焼肉" tabindex="0">
+            <div class="dish-card__art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="86" class="plate"/>
+                <ellipse cx="100" cy="118" rx="58" ry="20" fill="#2c2119"/>
+                <path d="M58 104 q14 -18 34 -10 q-2 16 -18 20 q-14 2 -16 -10z" fill="#a83a45"/>
+                <path d="M88 92 q18 -14 36 -4 q0 16 -16 20 q-18 2 -20 -16z" fill="#c14b57"/>
+                <path d="M118 102 q16 -12 30 -2 q-2 14 -16 16 q-14 0 -14 -14z" fill="#a83a45"/>
+                <path d="M66 100 q10 -8 20 -6 M94 92 q12 -8 24 -4 M124 104 q8 -6 18 -3" stroke="#e8b4b8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="84" cy="108" r="1.6" fill="#f8f4ea"/>
+                <circle cx="112" cy="104" r="1.6" fill="#f8f4ea"/>
+                <path d="M140 66 l14 -10 M146 72 l10 -7" stroke="#7fae5a" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="dish-card__meta">
+              <span class="dish-card__num">04</span>
+              <span class="dish-card__tag">Varmrätt</span>
+            </div>
+            <h3 class="dish-card__name">Yakiniku</h3>
+            <p class="dish-card__kanji" aria-hidden="true">焼肉</p>
+            <p class="dish-card__desc">Tunt skivad biff, snabbt stekt över hög värme. Serveras med ris och mixsallad.</p>
+            <p class="dish-card__price">169 kr</p>
+          </article>
+
+          <!-- 05 · KARAAGE -->
+          <article class="dish-card" data-accent="#ffc93c" data-kanji="唐揚げ" tabindex="0">
+            <div class="dish-card__art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="86" class="plate"/>
+                <ellipse cx="100" cy="126" rx="54" ry="16" fill="#2c2119"/>
+                <path d="M70 100 q-4 -22 20 -22 q20 0 16 22 q-2 14 -18 14 q-16 0 -18 -14z" fill="#d98a3d"/>
+                <path d="M104 92 q2 -20 22 -16 q18 4 12 22 q-4 12 -18 10 q-14 -2 -16 -16z" fill="#c97a30"/>
+                <path d="M58 116 q-2 -16 14 -16 q16 0 14 16 q-2 10 -14 10 q-12 0 -14 -10z" fill="#e09a4a"/>
+                <circle cx="82" cy="92" r="2" fill="#a05a20"/>
+                <circle cx="96" cy="102" r="2" fill="#a05a20"/>
+                <circle cx="118" cy="94" r="2" fill="#a05a20"/>
+                <circle cx="70" cy="112" r="2" fill="#a05a20"/>
+                <path d="M128 118 a16 16 0 0 1 16 -16 l0 16 z" fill="#ffd95c"/>
+                <path d="M128 118 a16 16 0 0 1 16 -16" stroke="#f2e9d8" stroke-width="3"/>
+              </svg>
+            </div>
+            <div class="dish-card__meta">
+              <span class="dish-card__num">05</span>
+              <span class="dish-card__tag">Varmrätt</span>
+            </div>
+            <h3 class="dish-card__name">Karaage</h3>
+            <p class="dish-card__kanji" aria-hidden="true">唐揚げ</p>
+            <p class="dish-card__desc">Japansk friterad kyckling — krispig utanpå, saftig inuti. Med sweet chili-dipp.</p>
+            <p class="dish-card__price">165 kr</p>
+          </article>
+
+          <!-- 06 · GYOZA -->
+          <article class="dish-card" data-accent="#9fd86b" data-kanji="餃子" tabindex="0">
+            <div class="dish-card__art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="86" class="plate"/>
+                <ellipse cx="96" cy="124" rx="56" ry="17" fill="#2c2119"/>
+                <path d="M52 116 q4 -22 26 -22 q22 0 26 22 q-26 8 -52 0z" fill="#f0e0c8"/>
+                <path d="M64 100 l4 10 M74 96 l3 11 M86 95 l0 11 M96 98 l-3 10" stroke="#d9c19a" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M92 112 q4 -20 25 -20 q21 0 25 20 q-25 8 -50 0z" fill="#e8d5b8"/>
+                <path d="M102 98 l4 9 M112 94 l2 10 M123 94 l0 10 M133 97 l-3 9" stroke="#cbb28a" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="146" cy="76" r="14" fill="#2c2119"/>
+                <circle cx="146" cy="76" r="9" fill="#8a4a2a"/>
+                <path d="M50 70 l10 -8 M56 76 l8 -6" stroke="#7fae5a" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="dish-card__meta">
+              <span class="dish-card__num">06</span>
+              <span class="dish-card__tag">Varmrätt</span>
+            </div>
+            <h3 class="dish-card__name">Gyoza</h3>
+            <p class="dish-card__kanji" aria-hidden="true">餃子</p>
+            <p class="dish-card__desc">Handknipta dumplings — välj kyckling, räka, fläsk eller vegansk fyllning.</p>
+            <p class="dish-card__price">165 kr</p>
+          </article>
+
+          <!-- 07 · RAMEN -->
+          <article class="dish-card" data-accent="#f2a65a" data-kanji="ラーメン" tabindex="0">
+            <div class="dish-card__art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="86" class="plate"/>
+                <path d="M46 96 h108 a54 44 0 0 1 -108 0 z" fill="#2c2119"/>
+                <path d="M46 96 h108" stroke="#e0475b" stroke-width="5"/>
+                <ellipse cx="100" cy="96" rx="48" ry="12" fill="#e8c07a"/>
+                <path d="M66 94 q8 6 16 0 q8 -6 16 0 q8 6 16 0 q8 -6 16 0" stroke="#f2e9d8" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                <circle cx="76" cy="88" r="11" fill="#f2e9d8"/>
+                <circle cx="78" cy="90" r="5" fill="#ffb347"/>
+                <circle cx="124" cy="88" r="12" fill="#c98a5a"/>
+                <circle cx="124" cy="88" r="6" fill="#e8b088"/>
+                <rect x="98" y="72" width="12" height="18" rx="2" fill="#26221c"/>
+                <path d="M58 44 L120 78 M70 38 L126 72" stroke="#d9c7a7" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="dish-card__meta">
+              <span class="dish-card__num">07</span>
+              <span class="dish-card__tag">Varmrätt</span>
+            </div>
+            <h3 class="dish-card__name">Ramen</h3>
+            <p class="dish-card__kanji" aria-hidden="true">ラーメン</p>
+            <p class="dish-card__desc">Ångande buljong med nudlar — välj tempuraräkor, fläsk eller tofu.</p>
+            <p class="dish-card__price">155 kr</p>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="deck__controls">
+        <button class="deck__arrow deck__arrow--prev magnetic" aria-label="Föregående rätt">←</button>
+        <div class="deck__progress"><div class="deck__progress-fill"></div></div>
+        <span class="deck__counter"><span class="deck__counter-current">01</span> / 07</span>
+        <button class="deck__arrow deck__arrow--next magnetic" aria-label="Nästa rätt">→</button>
+      </div>
+    </section>
+
+    <!-- ============ FULL MENU ============ -->
+    <section class="menu" id="hela-menyn">
+      <div class="menu__inner">
+        <p class="section-label" data-reveal>Hela menyn — メニュー</p>
+        <h2 class="menu__title" data-split>Från nigiri till ramen</h2>
+
+        <div class="menu__groups">
+          <div class="menu__group" data-reveal>
+            <h3 class="menu__group-title">Sushi &amp; Maki <span aria-hidden="true">寿司</span></h3>
+            <ul>
+              <li><span>Sushi mix · 8 bitar</span><em></em><strong>120</strong></li>
+              <li><span>Sushi mix · 12 bitar</span><em></em><strong>159</strong></li>
+              <li><span>Sushi mix · 16 bitar</span><em></em><strong>229</strong></li>
+              <li><span>Sushi mix · 30 bitar</span><em></em><strong>435</strong></li>
+              <li><span>Festbricka · 50 bitar</span><em></em><strong>850</strong></li>
+              <li><span>California maki · 5/10</span><em></em><strong>80/140</strong></li>
+              <li><span>Spicy salmon · 5/10</span><em></em><strong>90/160</strong></li>
+              <li><span>Tempura maki · 5/10</span><em></em><strong>95/170</strong></li>
+              <li><span>Dragon roll · 5/10</span><em></em><strong>95/170</strong></li>
+              <li><span>Sashimi · 15–35 bitar</span><em></em><strong>185–355</strong></li>
+            </ul>
+          </div>
+
+          <div class="menu__group" data-reveal>
+            <h3 class="menu__group-title">Varmrätter <span aria-hidden="true">温かい</span></h3>
+            <ul>
+              <li><span>Tori teriyaki</span><em></em><strong>159</strong></li>
+              <li><span>Yakitori</span><em></em><strong>155</strong></li>
+              <li><span>Yakiniku</span><em></em><strong>169</strong></li>
+              <li><span>Karaage</span><em></em><strong>165</strong></li>
+              <li><span>Lax teriyaki</span><em></em><strong>165</strong></li>
+              <li><span>Gyoza</span><em></em><strong>165</strong></li>
+              <li><span>Bibimbap</span><em></em><strong>175</strong></li>
+              <li><span>Ramen</span><em></em><strong>155</strong></li>
+              <li><span>Bentolåda</span><em></em><strong>185</strong></li>
+              <li><span>Poké bowl</span><em></em><strong>165</strong></li>
+            </ul>
+          </div>
+
+          <div class="menu__group" data-reveal>
+            <h3 class="menu__group-title">Tillbehör <span aria-hidden="true">おつまみ</span></h3>
+            <ul>
+              <li><span>Edamame</span><em></em><strong>55</strong></li>
+              <li><span>Sjögrässallad</span><em></em><strong>65</strong></li>
+              <li><span>Kimchisallad</span><em></em><strong>65</strong></li>
+              <li><span>Vårrullar</span><em></em><strong>65</strong></li>
+              <li><span>Tempuraräkor · 3 st</span><em></em><strong>90</strong></li>
+              <li><span>Räkchips</span><em></em><strong>30</strong></li>
+              <li><span>Ingefära</span><em></em><strong>30</strong></li>
+              <li><span>Dippsåser</span><em></em><strong>20</strong></li>
+              <li><span>Läsk · 33 cl</span><em></em><strong>20</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESTAURANGER ============ -->
+    <section class="locations" id="restauranger">
+      <div class="locations__inner">
+        <p class="section-label" data-reveal>Våra restauranger — 店舗</p>
+        <h2 class="locations__title" data-split>Sex kök runt Stockholm</h2>
+
+        <div class="locations__grid">
+          <article class="location" data-reveal>
+            <h3>Lidingö <span>Hantverkshuset</span></h3>
+            <p>Vasavägen 78</p>
+            <p>Mån–fre 11–20 · Lör–sön 12–20</p>
+            <a href="tel:087656100">08-765 61 00</a>
+          </article>
+          <article class="location" data-reveal>
+            <h3>Lidingö <span>Torsvik</span></h3>
+            <p>Stockholmsvägen 33</p>
+            <p>Mån–fre 11–20 · Lör–sön 12–20</p>
+            <a href="tel:087650180">08-765 01 80</a>
+          </article>
+          <article class="location" data-reveal>
+            <h3>Mölnvik <span>Värmdö köpcentrum</span></h3>
+            <p>Fenix väg 4</p>
+            <p>Mån–sön 11–20</p>
+            <a href="tel:0857010013">08-570 100 13</a>
+          </article>
+          <article class="location" data-reveal>
+            <h3>Värmdö <span>Gustavsbergs hamn</span></h3>
+            <p>Tyra Lundgrens väg 6</p>
+            <p>Mån–fre 10–20 · Lör–sön 11–20</p>
+            <a href="tel:0857010595">08-570 105 95</a>
+          </article>
+          <article class="location" data-reveal>
+            <h3>Saltsjöbaden <span>Solsidan</span></h3>
+            <p>Skyttevägen 15</p>
+            <p>Mån–fre 11–20 · Lör–sön 12–20</p>
+            <a href="tel:087173500">08-717 35 00</a>
+          </article>
+          <article class="location" data-reveal>
+            <h3>Täby <span></span></h3>
+            <p>Stockholmsvägen 114</p>
+            <p>Mån–tors 11–20 · Sön 12–20</p>
+            <a href="tel:087353309">08-735 33 09</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="cta__kanji" aria-hidden="true" data-parallax="-10">食</div>
+      <h2 class="cta__title" data-split>Hungrig?</h2>
+      <p class="cta__sub" data-reveal>Beställ online och hämta i din närmaste restaurang.</p>
+      <a href="#restauranger" class="btn btn--big magnetic" data-scroll-to="#restauranger" data-reveal><span>Beställ nu</span></a>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__kanji" aria-hidden="true">菊花</span>
+        <span class="footer__name">KIKKA</span>
+        <p>Äkta japansk sushi sedan 2004.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Sidfotens meny">
+        <a href="#meny" data-scroll-to="#meny">Meny</a>
+        <a href="#filosofi" data-scroll-to="#filosofi">Om oss</a>
+        <a href="#restauranger" data-scroll-to="#restauranger">Restauranger</a>
+      </nav>
+      <p class="footer__note">
+        Övningsprojekt inspirerat av sushibar.se — ej en officiell webbplats.
+      </p>
+    </div>
+  </footer>
+
+  <!-- GSAP + plugins (alla gratis sedan v3.13) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <!-- Lenis smooth scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
